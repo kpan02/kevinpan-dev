@@ -24,3 +24,42 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.signature {
+  --duration: 1.16s;
+  --delay: 0.2s;
+}
+
+.signature-pen {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 13.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  animation: draw-signature var(--duration) linear var(--delay) forwards;
+}
+
+/* First 68.9% is the star. It finishes quicker, holds briefly, then the P runs a little slower. */
+@keyframes draw-signature {
+  0% {
+    stroke-dashoffset: 1;
+  }
+  61.3% {
+    stroke-dashoffset: 0.311;
+  }
+  69.1% {
+    stroke-dashoffset: 0.311;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signature-pen {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
