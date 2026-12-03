@@ -11,7 +11,7 @@ const links = [
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-12 pb-16">
-      <h1 className="text-4xl font-bold">KEVIN PAN</h1>
+      <h1 className="text-4xl font-semibold">KEVIN PAN</h1>
       <Signature />
       <nav className="flex flex-col items-center gap-1 text-xl leading-tight">
         {links.map((link) => (
