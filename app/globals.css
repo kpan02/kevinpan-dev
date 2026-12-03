@@ -38,6 +38,9 @@ body {
   stroke-linejoin: round;
   stroke-dasharray: 1 1;
   stroke-dashoffset: 1;
+}
+
+.signature.is-drawing .signature-pen {
   animation: draw-signature var(--duration) linear var(--delay) forwards;
 }
 
@@ -58,8 +61,15 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .signature-pen {
+  .signature-pen,
+  .signature.is-drawing .signature-pen {
     animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (scripting: none) {
+  .signature-pen {
     stroke-dashoffset: 0;
   }
 }
