@@ -19,7 +19,7 @@ export function Signature() {
   return (
     <svg
       viewBox="35 34 465 350"
-      className={draw ? "signature is-drawing h-28 w-auto" : "signature h-28 w-auto"}
+      className={draw ? "signature is-drawing h-[6.48rem] w-auto" : "signature h-[6.48rem] w-auto"}
       aria-hidden="true"
     >
       <path
