@@ -6,6 +6,7 @@ const links = [
   { label: "GitHub", href: "https://github.com/kpan02" },
   { label: "Photography", href: "https://www.nyc-gallery.com/" },
   { label: "Minesweeper", href: "https://minesweeper.online/player/1224294" },
+  { label: "Contact", href: "mailto:kevinpan.cs@gmail.com" },
 ];
 
 export default function Home() {
